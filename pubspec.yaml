@@ -1,7 +1,7 @@
 name: mano
 description: "Ma'no — Qur'onni so'zma-so'z tushunish ilovasi (o'zbek tilida)."
 publish_to: 'none'
-version: 0.1.0+1
+version: 0.2.0+2
 
 environment:
   sdk: ^3.6.0
@@ -10,6 +10,8 @@ dependencies:
   flutter:
     sdk: flutter
   google_fonts: ^6.2.1
+  just_audio: '>=0.9.40 <1.0.0'
+  shared_preferences: ^2.3.0
 
 dev_dependencies:
   flutter_test:
@@ -21,3 +23,5 @@ flutter:
   assets:
     - assets/data/
     - assets/data/surahs/
+    - assets/sounds/
+    - assets/fonts/

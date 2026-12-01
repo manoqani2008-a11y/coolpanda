@@ -30,6 +30,13 @@ jobs:
           channel: stable
           cache: true
 
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Qur'on ma'lumotlari (114 sura) va shrift
+        run: python3 tools/build_data.py
+
       - name: Platforma fayllarini yaratish
         run: |
           flutter create . --org uz.mano --project-name mano --platforms android,web
