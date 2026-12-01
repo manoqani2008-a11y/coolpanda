@@ -1,0 +1,37 @@
+{
+ "version": 1,
+ "surahs": [
+  {
+   "id": 1,
+   "nameUz": "Al-Fotiha",
+   "nameAr": "الفاتحة",
+   "meaningUz": "Ochuvchi",
+   "ayahCount": 7,
+   "available": true
+  },
+  {
+   "id": 112,
+   "nameUz": "Al-Ixlos",
+   "nameAr": "الإخلاص",
+   "meaningUz": "Ixlos",
+   "ayahCount": 4,
+   "available": false
+  },
+  {
+   "id": 113,
+   "nameUz": "Al-Falaq",
+   "nameAr": "الفلق",
+   "meaningUz": "Tong",
+   "ayahCount": 5,
+   "available": false
+  },
+  {
+   "id": 114,
+   "nameUz": "An-Nos",
+   "nameAr": "الناس",
+   "meaningUz": "Odamlar",
+   "ayahCount": 6,
+   "available": false
+  }
+ ]
+}

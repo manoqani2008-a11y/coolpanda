@@ -1,0 +1,376 @@
+{
+ "id": 1,
+ "nameUz": "Al-Fotiha",
+ "nameAr": "الفاتحة",
+ "meaningUz": "Ochuvchi",
+ "revelation": "makkiy",
+ "translationSource": "draft",
+ "ayahs": [
+  {
+   "n": 1,
+   "translation": "Mehribon va rahmli Alloh nomi bilan.",
+   "reviewed": false,
+   "words": [
+    {
+     "position": 1,
+     "ar": "بِسْمِ",
+     "translit": "bismi",
+     "meaning": "nomi bilan",
+     "root": "س م و",
+     "note": "«Bi» — bilan, «ism» — nom. Har bir ishni Allohning nomi bilan boshlash.",
+     "visual": "rings",
+     "keys": []
+    },
+    {
+     "position": 2,
+     "ar": "ٱللَّهِ",
+     "translit": "allohi",
+     "meaning": "Alloh",
+     "root": "ء ل ه",
+     "note": "Yagona ibodatga loyiq Zotning xos ismi; boshqa hech kimga berilmaydi.",
+     "visual": "burst",
+     "keys": [
+      "YAGONA",
+      "IBODATGA LOYIQ"
+     ]
+    },
+    {
+     "position": 3,
+     "ar": "ٱلرَّحْمَٰنِ",
+     "translit": "ar-rohmani",
+     "meaning": "Mehribon",
+     "root": "ر ح م",
+     "note": "Rahmati bu dunyoda hammani — har bir jonzotni qamrab olgan.",
+     "visual": "waves",
+     "keys": [
+      "KENG",
+      "HAMMAGA"
+     ]
+    },
+    {
+     "position": 4,
+     "ar": "ٱلرَّحِيمِ",
+     "translit": "ar-rohiymi",
+     "meaning": "Rahmli",
+     "root": "ر ح م",
+     "note": "Rahmati doimiy; ayniqsa oxiratda mo'minlarga xos.",
+     "visual": "rings",
+     "keys": []
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "translation": "Barcha hamd olamlarning Robbi — Alloh uchundir.",
+   "reviewed": false,
+   "words": [
+    {
+     "position": 1,
+     "ar": "ٱلْحَمْدُ",
+     "translit": "al-hamdu",
+     "meaning": "Barcha hamd",
+     "root": "ح م د",
+     "note": "Muhabbat va minnatdorlik bilan aytiladigan maqtov.",
+     "visual": "waves",
+     "keys": [
+      "MUHABBAT",
+      "SHUKR"
+     ]
+    },
+    {
+     "position": 2,
+     "ar": "لِلَّهِ",
+     "translit": "lillahi",
+     "meaning": "Alloh uchundir",
+     "root": "ء ل ه",
+     "note": "«Li» — uchun, tegishli. Har qanday maqtov faqat Unga tegishli.",
+     "visual": "burst",
+     "keys": []
+    },
+    {
+     "position": 3,
+     "ar": "رَبِّ",
+     "translit": "robbi",
+     "meaning": "Robbi",
+     "root": "ر ب ب",
+     "note": "Egasi, tarbiya qiluvchisi va har lahzada rizq berib turuvchisi.",
+     "visual": "rings",
+     "keys": []
+    },
+    {
+     "position": 4,
+     "ar": "ٱلْعَٰلَمِينَ",
+     "translit": "al-ʼalamiyn",
+     "meaning": "olamlarning",
+     "root": "ع ل م",
+     "note": "Har bir olam — o'z Yaratuvchisiga ishora qiluvchi belgi (ʼalama).",
+     "visual": "orbits",
+     "keys": [
+      "BELGI",
+      "YARATUVCHI"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "translation": "U mehribon va rahmlidir.",
+   "reviewed": false,
+   "words": [
+    {
+     "position": 1,
+     "ar": "ٱلرَّحْمَٰنِ",
+     "translit": "ar-rohmani",
+     "meaning": "Mehribon",
+     "root": "ر ح م",
+     "note": "Ikkinchi marta eslatiladi: Robbning tarbiyasi rahmat asosida.",
+     "visual": "waves",
+     "keys": [
+      "KENG",
+      "HAMMAGA"
+     ]
+    },
+    {
+     "position": 2,
+     "ar": "ٱلرَّحِيمِ",
+     "translit": "ar-rohiymi",
+     "meaning": "Rahmli",
+     "root": "ر ح م",
+     "note": "Rahmati to'xtamaydi, bandasiga qayta-qayta qaytadi.",
+     "visual": "rings",
+     "keys": []
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "translation": "Jazo kunining Egasidir.",
+   "reviewed": false,
+   "words": [
+    {
+     "position": 1,
+     "ar": "مَٰلِكِ",
+     "translit": "maaliki",
+     "meaning": "Egasi",
+     "root": "م ل ك",
+     "note": "Mulki ham, hukmi ham to'liq Uniki bo'lgan Zot.",
+     "visual": "burst",
+     "keys": []
+    },
+    {
+     "position": 2,
+     "ar": "يَوْمِ",
+     "translit": "yavmi",
+     "meaning": "kunining",
+     "root": "ي و م",
+     "note": "Belgilangan va albatta keladigan kun.",
+     "visual": "orbits",
+     "keys": []
+    },
+    {
+     "position": 3,
+     "ar": "ٱلدِّينِ",
+     "translit": "ad-diyn",
+     "meaning": "Jazo",
+     "root": "د ي ن",
+     "note": "Hisob-kitob: har kim qilganiga yarasha mukofot yoki jazo oladi.",
+     "visual": "waves",
+     "keys": [
+      "ADOLAT",
+      "HISOB"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "translation": "Faqat Senga ibodat qilamiz va faqat Sendan yordam so'raymiz.",
+   "reviewed": false,
+   "words": [
+    {
+     "position": 1,
+     "ar": "إِيَّاكَ",
+     "translit": "iyyaka",
+     "meaning": "Faqat Senga",
+     "root": null,
+     "note": "Olmosh gap boshiga chiqarilgan: «faqat Sen», boshqa hech kimga emas.",
+     "visual": "burst",
+     "keys": []
+    },
+    {
+     "position": 2,
+     "ar": "نَعْبُدُ",
+     "translit": "naʼbudu",
+     "meaning": "ibodat qilamiz",
+     "root": "ع ب د",
+     "note": "Muhabbat va itoat bilan to'liq bo'ysunish.",
+     "visual": "rings",
+     "keys": []
+    },
+    {
+     "position": 3,
+     "ar": "وَإِيَّاكَ",
+     "translit": "va iyyaka",
+     "meaning": "va faqat Sendan",
+     "root": null,
+     "note": "Takrorlanishi bildiradi: yordam so'rash ham faqat Ungadir.",
+     "visual": "burst",
+     "keys": []
+    },
+    {
+     "position": 4,
+     "ar": "نَسْتَعِينُ",
+     "translit": "nastaʼiyn",
+     "meaning": "yordam so'raymiz",
+     "root": "ع و ن",
+     "note": "Har bir ishda madad va quvvat so'rash.",
+     "visual": "waves",
+     "keys": [
+      "MADAD",
+      "QUVVAT"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "translation": "Bizni to'g'ri yo'lga hidoyat qil.",
+   "reviewed": false,
+   "words": [
+    {
+     "position": 1,
+     "ar": "ٱهْدِنَا",
+     "translit": "ihdina",
+     "meaning": "bizni hidoyat qil",
+     "root": "ه د ي",
+     "note": "Yo'lni ko'rsat, unda yurgiz va unda sobit qil.",
+     "visual": "path",
+     "keys": []
+    },
+    {
+     "position": 2,
+     "ar": "ٱلصِّرَٰطَ",
+     "translit": "as-sirota",
+     "meaning": "yo'lga",
+     "root": "ص ر ط",
+     "note": "Keng, ochiq va manzilga olib boruvchi yo'l.",
+     "visual": "path",
+     "keys": []
+    },
+    {
+     "position": 3,
+     "ar": "ٱلْمُسْتَقِيمَ",
+     "translit": "al-mustaqiym",
+     "meaning": "to'g'ri",
+     "root": "ق و م",
+     "note": "Egri-bugri bo'lmagan, tik va barqaror.",
+     "visual": "path",
+     "keys": []
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "translation": "Sen ne'mat bergan zotlarning yo'liga — g'azabga uchraganlarning ham, adashganlarning ham yo'liga emas.",
+   "reviewed": false,
+   "words": [
+    {
+     "position": 1,
+     "ar": "صِرَٰطَ",
+     "translit": "sirota",
+     "meaning": "yo'liga",
+     "root": "ص ر ط",
+     "note": "O'sha to'g'ri yo'l — avval yurganlar bosib o'tgan yo'l.",
+     "visual": "path",
+     "keys": []
+    },
+    {
+     "position": 2,
+     "ar": "ٱلَّذِينَ",
+     "translit": "allaziyna",
+     "meaning": "zotlarning",
+     "root": null,
+     "note": "«Ular» — ne'matga sazovor bo'lganlar.",
+     "visual": "orbits",
+     "keys": []
+    },
+    {
+     "position": 3,
+     "ar": "أَنْعَمْتَ",
+     "translit": "anʼamta",
+     "meaning": "ne'mat berding",
+     "root": "ن ع م",
+     "note": "Iymon, hidoyat va yaxshilik bilan siylading.",
+     "visual": "burst",
+     "keys": [
+      "IYMON",
+      "HIDOYAT"
+     ]
+    },
+    {
+     "position": 4,
+     "ar": "عَلَيْهِمْ",
+     "translit": "ʼalayhim",
+     "meaning": "ularga",
+     "root": null,
+     "note": "«ʼAla» — ustiga, «him» — ular.",
+     "visual": "rings",
+     "keys": []
+    },
+    {
+     "position": 5,
+     "ar": "غَيْرِ",
+     "translit": "g'oyri",
+     "meaning": "emas",
+     "root": "غ ي ر",
+     "note": "Istisno: ularning yo'li emas.",
+     "visual": "scatter",
+     "keys": []
+    },
+    {
+     "position": 6,
+     "ar": "ٱلْمَغْضُوبِ",
+     "translit": "al-mag'zubi",
+     "meaning": "g'azabga uchraganlar",
+     "root": "غ ض ب",
+     "note": "Haqni bilib turib, unga amal qilmaganlar.",
+     "visual": "scatter",
+     "keys": []
+    },
+    {
+     "position": 7,
+     "ar": "عَلَيْهِمْ",
+     "translit": "ʼalayhim",
+     "meaning": "ularga",
+     "root": null,
+     "note": "Ya'ni g'azab ularning ustiga tushgan.",
+     "visual": "rings",
+     "keys": []
+    },
+    {
+     "position": 8,
+     "ar": "وَلَا",
+     "translit": "va la",
+     "meaning": "va ... ham emas",
+     "root": null,
+     "note": "Inkorni kuchaytiradi.",
+     "visual": "scatter",
+     "keys": []
+    },
+    {
+     "position": 9,
+     "ar": "ٱلضَّآلِّينَ",
+     "translit": "az-zolliyn",
+     "meaning": "adashganlar",
+     "root": "ض ل ل",
+     "note": "Haqni bilmay, yo'ldan ozib ketganlar.",
+     "visual": "scatter",
+     "keys": [
+      "YO'LDAN",
+      "OZISH"
+     ]
+    }
+   ]
+  }
+ ]
+}
